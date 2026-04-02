@@ -12,51 +12,82 @@ Welcome, Trainer! Professor Oak is hiring a **Data Researcher** for his lab in P
 
 ## Setup (Step by Step)
 
-### 1. Open your Terminal
+### Mac / Linux
+
+#### 1. Open your Terminal
 
 - **Mac:** Press `Cmd + Space`, type "Terminal", press Enter
-- **Windows:** Press `Win + R`, type "cmd", press Enter (or search for "Terminal")
 - **Linux:** Press `Ctrl + Alt + T`
 
-### 2. Install `uv` (Python package manager)
-
-Copy and paste this command into your terminal and press Enter:
+#### 2. Install `uv` and run
 
 ```bash
+# Install uv (Python package manager)
 curl -LsSf https://astral.sh/uv/install.sh | sh
 ```
 
-Close and reopen your terminal after installing.
-
-### 3. Navigate to the project folder
+Close and reopen your terminal, then:
 
 ```bash
-cd path/to/pokedex-dojo
-```
+# Clone the project
+git clone https://github.com/gosantos/pokedex-dojo.git
+cd pokedex-dojo
 
-Replace `path/to/pokedex-dojo` with wherever you saved this folder. For example:
-
-```bash
-cd ~/Downloads/pokedex-dojo
-```
-
-### 4. Install dependencies
-
-```bash
+# Install dependencies (automatically installs Python too)
 uv sync
-```
 
-This will automatically install Python and all required libraries. It may take a minute the first time.
-
-### 5. Launch Jupyter Notebook
-
-```bash
+# Launch Jupyter
 uv run jupyter notebook
 ```
 
-This will open a browser window with the project files.
+This opens a browser window with the project files.
 
-### 6. Start the challenges!
+---
+
+### Windows (using WSL2)
+
+We use **WSL2** (Windows Subsystem for Linux) -- it gives you a real Linux terminal inside Windows.
+
+#### 1. Install WSL2 (skip if you already have it)
+
+Open **PowerShell as Administrator** (press `Win + X`, select "Terminal (Admin)") and run:
+
+```powershell
+wsl --install
+```
+
+**Restart your computer** when prompted. After restarting, Ubuntu will open and ask you to create a username and password.
+
+> If `wsl --install` says WSL is already installed, just run `wsl` to open it.
+
+#### 2. Install `uv` and run (inside Ubuntu/WSL)
+
+Open **Ubuntu** from the Start menu (or type `wsl` in any terminal) and run:
+
+```bash
+# Install uv (Python package manager)
+curl -LsSf https://astral.sh/uv/install.sh | sh
+```
+
+Close and reopen Ubuntu, then:
+
+```bash
+# Clone the project
+git clone https://github.com/gosantos/pokedex-dojo.git
+cd pokedex-dojo
+
+# Install dependencies (automatically installs Python too)
+uv sync
+
+# Launch Jupyter
+uv run jupyter notebook
+```
+
+A URL will appear (like `http://localhost:8888/tree?token=...`). Copy it and paste it into your browser (Chrome, Edge, etc.).
+
+---
+
+### Start the challenges!
 
 Open `notebooks/01_python_basics.ipynb` and follow Professor Oak's instructions.
 
