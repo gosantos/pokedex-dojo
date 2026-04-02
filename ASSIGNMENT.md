@@ -54,89 +54,11 @@ To earn this position, you must complete **two challenges**:
 
 ## How to Apply
 
-### Step 1: Access the challenge materials
+Everything you need is here:
 
-```
-https://github.com/gosantos/pokedex-dojo
-```
+### https://github.com/gosantos/pokedex-dojo
 
-### Step 2: Set up your environment
-
-#### Mac / Linux
-
-Open your **Terminal** (Mac: `Cmd + Space`, type "Terminal") and run:
-
-```bash
-# Install uv (Python package manager)
-curl -LsSf https://astral.sh/uv/install.sh | sh
-```
-
-Close and reopen your terminal, then:
-
-```bash
-# Clone the challenge repository
-git clone https://github.com/gosantos/pokedex-dojo.git
-
-# Enter the project
-cd pokedex-dojo
-
-# Install everything
-uv sync
-
-# Launch the challenges
-uv run jupyter notebook
-```
-
-#### Windows (using WSL2)
-
-We'll use **WSL2** (Windows Subsystem for Linux) -- it gives you a real Linux terminal inside Windows. This is what most developers use on Windows and it's the easiest way to follow along.
-
-**Step 2a: Install WSL2** (skip if you already have it)
-
-Open **PowerShell as Administrator** (press `Win + X`, select "Terminal (Admin)" or "PowerShell (Admin)") and run:
-
-```powershell
-wsl --install
-```
-
-This installs WSL2 with Ubuntu. **Restart your computer** when prompted. After restarting, Ubuntu will open automatically and ask you to create a username and password (pick anything you'll remember).
-
-> **Tip:** If `wsl --install` says WSL is already installed, just run `wsl` to open it.
-
-**Step 2b: Set up the project inside WSL**
-
-Open **Ubuntu** (search for "Ubuntu" in the Start menu, or just type `wsl` in any terminal) and run:
-
-```bash
-# Install uv (Python package manager)
-curl -LsSf https://astral.sh/uv/install.sh | sh
-```
-
-Close and reopen Ubuntu, then:
-
-```bash
-# Clone the challenge repository
-git clone https://github.com/gosantos/pokedex-dojo.git
-
-# Enter the project
-cd pokedex-dojo
-
-# Install everything
-uv sync
-
-# Launch the challenges
-uv run jupyter notebook
-```
-
-A URL will appear in the terminal (something like `http://localhost:8888/tree?token=...`). Copy it and paste it into your browser (Chrome, Edge, etc.) to open Jupyter.
-
-> **Don't have `git`?** It comes pre-installed with Ubuntu on WSL. If for some reason it's missing, run `sudo apt update && sudo apt install git -y`.
-
-### Step 3: Complete the challenges
-
-Open `notebooks/01_python_basics.ipynb` and follow the instructions. When you're done, move on to `notebooks/02_pokedex_analysis.ipynb`.
-
-Each exercise has a **check cell** -- run it to see if your answer is correct. If you see `PASSED!`, move on. If you see an error, read it carefully and try again.
+Follow the setup instructions in the **README** to get your environment ready, then start with Challenge 1.
 
 ---
 
