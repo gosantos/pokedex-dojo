@@ -1,0 +1,10 @@
+[project]
+name = "pokedex-dojo"
+version = "0.1.0"
+description = "Professor Oak's Data Researcher Hiring Challenge"
+requires-python = ">=3.12"
+dependencies = [
+    "jupyter>=1.0",
+    "pandas>=2.2",
+    "matplotlib>=3.9",
+]
